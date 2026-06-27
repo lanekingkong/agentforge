@@ -16,7 +16,7 @@
 
 ---
 
-## Overview
+##概述
 
 **AgentForge** is a desktop application built with **Electron + React + Python FastAPI** that enables developers to configure multiple AI agents — each with distinct roles and capabilities — to collaborate as a team and autonomously complete complex software engineering projects. Think of it as giving every developer their own AI SWAT team operating locally on their machine.
 
@@ -199,7 +199,7 @@ Agents can be mixed and matched — you could use Claude Code as Developer, Gemi
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/agentforge.git
+git clone https://github.com/lanekingkong/agentforge.git
 cd agentforge
 
 # Install frontend dependencies
